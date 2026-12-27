@@ -9,11 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://zidrosolutions.com"><img src="https://img.shields.io/badge/Website-zidrosolutions.com-0A66C2?style=flat-square" alt="Website" /></a>
-  <a href="https://zidrosolutions.com/download"><img src="https://img.shields.io/badge/Free%20Trial-14%20Days%20(No%20Card)-2EA043?style=flat-square" alt="14-Day Free Trial" /></a>
-  <img src="https://img.shields.io/badge/Autodesk%20Inventor-2026%20%7C%202027%20(x64)-F9A825?style=flat-square" alt="Inventor 2026 & 2027" />
-  <img src="https://img.shields.io/badge/MCP%20Tools-25%20Native%20CAD%20Tools-7C3AED?style=flat-square" alt="25 MCP Tools" />
-  <img src="https://img.shields.io/badge/Execution-100%25%20Local%20(127.0.0.1)-111827?style=flat-square" alt="100% Local" />
+  <a href="https://zidrosolutions.com"><img src="assets/badges/website.svg" alt="Website: zidrosolutions.com" /></a>
+  <a href="https://zidrosolutions.com/download"><img src="assets/badges/trial.svg" alt="Free Trial: 14 Days (No Card)" /></a>
+  <img src="assets/badges/inventor.svg" alt="Autodesk Inventor 2026 & 2027 (x64)" />
+  <img src="assets/badges/mcp.svg" alt="MCP: 25 Native CAD Tools" />
+  <img src="assets/badges/local.svg" alt="Execution: 100% Local (127.0.0.1)" />
 </p>
 
 ---
